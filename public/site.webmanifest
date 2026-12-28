@@ -1,0 +1,16 @@
+{
+  "name": "Mark Jay Cada — Portfolio",
+  "short_name": "MJC",
+  "description": "Portfolio of Mark Jay Cada — Front-end software engineer (5+ years) & remote virtual assistant offering web development, data entry, and admin support.",
+  "start_url": "/my-portfolio/",
+  "display": "browser",
+  "background_color": "#FAF8F4",
+  "theme_color": "#302033",
+  "icons": [
+    {
+      "src": "./og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png"
+    }
+  ]
+}
